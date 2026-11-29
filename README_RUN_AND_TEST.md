@@ -48,7 +48,7 @@ docker network create schemaforge-bridge
 docker compose --profile dev up --build
 ```
 
-- The first command makes the settings file. Its default values work as they are.
+- The first command makes the settings file. Its default values work as they are. Sign in with Google is the one thing they leave off, so use an email and password.
 - The second makes a Docker network that the setup expects. If it says the network already exists, that is fine.
 - The third builds and starts the backend, PostgreSQL and a mail catcher.
 
